@@ -28,7 +28,8 @@ html {
 }
 /* //Base style */
 body {
-    width: 1400px;
+    width: 100%;
+    max-width: 1400px;
     background-color: #fff;
     color: #333;
     font-family: 'メイリオ', 'arial', sans-serif;
